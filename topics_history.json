@@ -136,5 +136,11 @@
     "content_type": "tips",
     "published_at": "2026-12-02T13:01:55.301704+00:00",
     "url": "https://dev.to/scobsmett/6-tricks-to-get-ai-to-stop-hallucinating-fake-details-and-stick-to-what-it-actually-knows-3f05"
+  },
+  {
+    "title": "What Is Semantic Search? (And Why Google Finally Understands You're Looking for That Thing, Not That Other Thing With the Same Name)",
+    "content_type": "concept",
+    "published_at": "2026-12-09T13:01:46.075720+00:00",
+    "url": "https://dev.to/scobsmett/what-is-semantic-search-and-why-google-finally-understands-youre-looking-for-that-thing-not-1h70"
   }
 ]
